@@ -20,7 +20,17 @@ Los números pueden ser de diferentes tipos nosotros usaremos los siguientes:
 * double
 
 
+## Booleanos
 
+Son un tipo de dato que solo almacenan true o false. Se suelen usar en condiciones (mayorEdad, disponible,...)
+
+```csharp
+int edad = 19;
+bool mayorEdad = edad >=18 ? true : false;
+
+bool disponible = true;
+bool agotado = false;
+```
 ## Structs (Estructuras)
 
 Las estructuras permiten crear nuestros propios tipos de datos con los cuales podremos trabajar, por ejemplo si queremos almacenar información de un libro podemos hacer una estructura que tenga la información relativa a ese libro
