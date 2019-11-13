@@ -28,3 +28,28 @@ Console.WriteLine("Hola " + miTexto + " ¿Cómo estás?");
 
 Otra característica vital en nuestros programas para consola/terminal será la introducción de información, para ello haremos uso de la función ```Console.ReadLine()```. Esta función devuelve un string por lo que tendremos que capturarlo y utilizarlo en base a lo que necesitemos.
 
+
+```csharp
+//Para mostrar una variable de tipo string podemos hacer lo siguiente
+string texto= Console.ReadLine();
+Console.WriteLine(texto);
+```
+A continuación podemos hacer uso de lo visto hasta ahora. Para que el programa espere responda a un usuario en base a su nombre.
+```csharp
+//Para mostrar una variable de tipo string podemos hacer lo siguiente
+Console.WriteLine("¿Cómo te llamas?");
+string miNombre =  Console.ReadLine();
+Console.WriteLine("Hola " + miTexto + " ¿Cómo estás?");
+```
+
+Como al leer ```Console.ReadLine()``` nos devuelve un ```string``` si quisieramos leer números tendremos que convertirlos. Para ello podemos usar ```Convert.ToInt32()```.
+
+```csharp
+int a = Convert.ToInt32(Console.ReadLine());
+int b = Convert.ToInt32(Console.ReadLine());
+int sum = a + b;
+
+Console.WriteLine(a + " + " + b + " = " + sum);
+
+```
+
