@@ -14,5 +14,17 @@ Console.WriteLine(miTexto);
 //Podemos mostrar texto sin necesidad de guardarlo en una variable.
 Console.WriteLine("Hola Mundo!!");
 
-
 ```
+
+Además es posible unir varias variables o cadenas de texto para obtener un mensaje personalizado. Para ello basta con poner un ```+``` entre las diferentes variables.
+
+```csharp
+//Para mostrar una variable de tipo string podemos hacer lo siguiente
+string miNombre= "Pedro";
+Console.WriteLine("Hola " + miTexto + " ¿Cómo estás?");
+```
+
+# Entrada de información
+
+Otra característica vital en nuestros programas para consola/terminal será la introducción de información, para ello haremos uso de la función ```Console.ReadLine()```. Esta función devuelve un string por lo que tendremos que capturarlo y utilizarlo en base a lo que necesitemos.
+
