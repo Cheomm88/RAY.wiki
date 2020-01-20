@@ -116,3 +116,4 @@ records.Sort((s1, s2) => s1.Score.CompareTo(s2.Score));
 [Datos de tipo Bool](https://docs.microsoft.com/es-es/dotnet/csharp/language-reference/keywords/bool)
 [Documentación ficheros](https://studylib.es/doc/7096513/guia%2312--tema--%E2%80%9Carchivos-en-c%23%E2%80%9D)
 [Clase Lista](https://docs.microsoft.com/es-es/dotnet/api/system.collections.generic.list-1?view=netframework-4.8)
+[Ordenar Listas](https://stackoverflow.com/questions/6424420/how-to-sort-a-list-by-a-integer-stored-in-the-struct-my-list-holds/6424553)
