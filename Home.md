@@ -73,7 +73,43 @@ arrayInt[0] = 15;
 ```
 
 
+## Listas
 
+Las listas podemos considerarlas como la evolución de los arrays, en ellas podemos modificar el tamaño de las mismas añadiendo un elemento.
+
+Otra función muy útil es la de Sort (ordenar) veamos un ejemplo.
+
+```csharp
+//Supongamos que tenemos un struct con las puntuaciones de un juego con nombre, puntación y la fecha....
+struct Highscore
+{
+    public string Name;
+    public int Score;
+    public string Date;
+
+}
+
+//Podemos crear una lista de la siguiente manera
+
+List<Highscore> records = new List<Highscore>();
+
+//Podemos añadir siempre que queramos nuevos elementos
+for(int i = 0; i < 10; i++)
+{
+   Highscore newRecord = new Highscore ();
+   newRecord.Name = "Skrillex";
+   newRecord.Score = 128;
+   newRecord.Date = "16/01/1988";
+   //Añade record
+   records.Add(newRecord);
+}
+
+//Usamos la función sort para ordenar. Lo que hace es comparar dos elementos de la lista en este caso s1 y s2.
+
+records.Sort((s1, s2) => s1.Score.CompareTo(s2.Score));
+
+
+```
 
 
 # Bibliografía
