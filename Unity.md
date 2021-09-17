@@ -8,5 +8,8 @@
 
 1. [Clases](https://github.com/Cheomm88/RAY/blob/master/Unity/Clases.md)
 
+1. [Interfaz de Usuario] ()
+
+1. [Componente Transform](https://github.com/Cheomm88/RAY/wiki/Transform)
 
 1. [Input System](https://github.com/Cheomm88/RAY/wiki/Input-System)
