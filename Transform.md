@@ -23,3 +23,9 @@ Si ponemos lo siguiente en el Update nuestro GameObject rotará
 `        transform.rotation += Quaternion.Euler(3f, 2f, 0f);
 `
 ## Escala
+
+La escala funciona de manera parecida a los otros dos apartados anteriores.
+
+Asignarle un tamaño fijo
+        `transform.localScale = new Vector3(3f, 2f, 0f);`
+Igualmente en el Update podríamos hacer que crezca indefinidamente.
