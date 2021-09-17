@@ -13,5 +13,13 @@ De esta manera estamos modificando la posición al punto en el espacio (1.0f, 2.
 Para lograr el efecto de mover algo podemos modificar el script de la siguiente manera `transform.position += new Vector3(1.0f,2.5f, 3.0f);` de modo que a la posición actual se le suma un desplazamiento de (1.0f, 2.5f, 3.0f) unidades. Si se realiza esto en el `Update` el GameObject se movera en una dirección hasta desaparecer.
 
 ## Rotación
+La rotación en el espacio 3D suele trabajarse con los Quaterions, pero por suerte para nosotros Unity permite trabajar con ángulos y rotaciones por cada eje.
 
+Para modificar la rotación se utiliza la función `Quaternion.Euler` que transforma los grados a un Quaterion y de ese modo podemos asignarlo a nuestro transform.rotation
+`        transform.rotation = Quaternion.Euler(3f, 2f, 0f);
+`
+Si ponemos lo siguiente en el Update nuestro GameObject rotará
+
+`        transform.rotation += Quaternion.Euler(3f, 2f, 0f);
+`
 ## Escala
